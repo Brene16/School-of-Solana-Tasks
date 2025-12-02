@@ -1,0 +1,8 @@
+   0.019970700s  INFO prepare_target{force=false package_id=task5 v0.1.0 (C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task5-Brene16) target="task5"}: cargo::core::compiler::fingerprint: fingerprint dirty for task5 v0.1.0 (C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task5-Brene16)/Check { test: false }/TargetInner { name: "task5", doc: true, ..: with_path("C:\\Users\\hhhhhhhh\\WEB3SEC\\SOLANA-TASKS\\task5-Brene16\\src\\main.rs", Edition2021) }
+   0.020080800s  INFO prepare_target{force=false package_id=task5 v0.1.0 (C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task5-Brene16) target="task5"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.022594900s  INFO prepare_target{force=false package_id=task5 v0.1.0 (C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task5-Brene16) target="task5"}: cargo::core::compiler::fingerprint: fingerprint dirty for task5 v0.1.0 (C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task5-Brene16)/Check { test: true }/TargetInner { name: "task5", doc: true, ..: with_path("C:\\Users\\hhhhhhhh\\WEB3SEC\\SOLANA-TASKS\\task5-Brene16\\src\\main.rs", Edition2021) }
+   0.022657900s  INFO prepare_target{force=false package_id=task5 v0.1.0 (C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task5-Brene16) target="task5"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+    Checking task5 v0.1.0 (C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task5-Brene16)
+error: could not compile `task5` (bin "task5") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `task5` (bin "task5" test) due to 1 previous error

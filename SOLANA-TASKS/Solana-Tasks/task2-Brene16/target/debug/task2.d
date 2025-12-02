@@ -1,0 +1,1 @@
+C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task2-Brene16\target\debug\task2.exe: C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task2-Brene16\src\calculator.rs C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task2-Brene16\src\main.rs C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task2-Brene16\src\shapes.rs C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task2-Brene16\src\tests.rs

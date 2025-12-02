@@ -1,0 +1,11 @@
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task4-Brene16/target/sbpf-solana-solana/release/deps/libthiserror-f91b4f6865a0d73b.rmeta: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/aserror.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/display.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/provide.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/var.rs
+
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task4-Brene16/target/sbpf-solana-solana/release/deps/libthiserror-f91b4f6865a0d73b.rlib: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/aserror.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/display.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/provide.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/var.rs
+
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task4-Brene16/target/sbpf-solana-solana/release/deps/thiserror-f91b4f6865a0d73b.d: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/aserror.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/display.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/provide.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/var.rs
+
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/lib.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/aserror.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/display.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/provide.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/thiserror-2.0.12/src/var.rs:

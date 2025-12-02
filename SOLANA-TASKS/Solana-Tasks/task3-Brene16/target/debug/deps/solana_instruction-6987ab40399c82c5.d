@@ -1,0 +1,10 @@
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task3-Brene16/target/debug/deps/solana_instruction-6987ab40399c82c5.d: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/account_meta.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/error.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/syscalls.rs
+
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task3-Brene16/target/debug/deps/libsolana_instruction-6987ab40399c82c5.rlib: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/account_meta.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/error.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/syscalls.rs
+
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task3-Brene16/target/debug/deps/libsolana_instruction-6987ab40399c82c5.rmeta: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/account_meta.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/error.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/syscalls.rs
+
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/lib.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/account_meta.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/error.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/solana-instruction-2.3.0/src/syscalls.rs:

@@ -1,0 +1,8 @@
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task3-Brene16/target/sbpf-solana-solana/release/deps/liblazy_static-25c4840d37b62b2f.rmeta: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs
+
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task3-Brene16/target/sbpf-solana-solana/release/deps/liblazy_static-25c4840d37b62b2f.rlib: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs
+
+/mnt/c/Users/hhhhhhhh/WEB3SEC/SOLANA-TASKS/task3-Brene16/target/sbpf-solana-solana/release/deps/lazy_static-25c4840d37b62b2f.d: /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs /home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs
+
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs:
+/home/hhhhhhhh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs:

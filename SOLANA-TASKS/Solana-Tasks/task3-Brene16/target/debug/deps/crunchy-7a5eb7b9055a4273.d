@@ -1,0 +1,10 @@
+C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task3-Brene16\target\debug\deps\libcrunchy-7a5eb7b9055a4273.rmeta: C:\Users\hhhhhhhh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crunchy-0.2.3\src\lib.rs C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task3-Brene16\target\debug\build\crunchy-269b8cb38d51a2f0\out\lib.rs
+
+C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task3-Brene16\target\debug\deps\libcrunchy-7a5eb7b9055a4273.rlib: C:\Users\hhhhhhhh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crunchy-0.2.3\src\lib.rs C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task3-Brene16\target\debug\build\crunchy-269b8cb38d51a2f0\out\lib.rs
+
+C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task3-Brene16\target\debug\deps\crunchy-7a5eb7b9055a4273.d: C:\Users\hhhhhhhh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crunchy-0.2.3\src\lib.rs C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task3-Brene16\target\debug\build\crunchy-269b8cb38d51a2f0\out\lib.rs
+
+C:\Users\hhhhhhhh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crunchy-0.2.3\src\lib.rs:
+C:\Users\hhhhhhhh\WEB3SEC\SOLANA-TASKS\task3-Brene16\target\debug\build\crunchy-269b8cb38d51a2f0\out\lib.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\hhhhhhhh\\WEB3SEC\\SOLANA-TASKS\\task3-Brene16\\target\\debug\\build\\crunchy-269b8cb38d51a2f0\\out
